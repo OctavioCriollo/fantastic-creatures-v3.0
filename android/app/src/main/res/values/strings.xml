@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Mythica</string>
+    <string name="tagline">Tu compañero mágico te está esperando</string>
+
+    <string name="onboarding_title">Mythica</string>
+    <string name="onboarding_subtitle">Cada persona tiene una criatura escrita en su destino. Vamos a despertar la tuya.</string>
+    <string name="onboarding_cta">Comenzar el ritual</string>
+    <string name="onboarding_gallery">Ver mi colección</string>
+
+    <string name="create_title">El ritual de invocación</string>
+    <string name="label_name">¿Cómo te llamas?</string>
+    <string name="label_birthdate">¿Cuándo naciste?</string>
+    <string name="label_wish">¿Cómo imaginas tu criatura?</string>
+    <string name="wish_hint">un dragón amable con alas de cristal…</string>
+    <string name="create_cta">Invocar mi criatura</string>
+
+    <string name="result_minted">Acuñada</string>
+    <string name="result_save">Guardar en mi colección</string>
+    <string name="result_again">Invocar otra</string>
+
+    <string name="gallery_title">Mi colección</string>
+    <string name="gallery_empty">Aún no has invocado ninguna criatura.</string>
+
+    <string name="detail_certificate">Certificado de autenticidad</string>
+    <string name="detail_abilities">Habilidades</string>
+    <string name="detail_personality">Personalidad</string>
+</resources>
